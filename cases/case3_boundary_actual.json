@@ -1,0 +1,27 @@
+{
+  "actual_result": {
+    "findings": [],
+    "schema": "change-risk-scan/1",
+    "summary": {
+      "added_lines": 0,
+      "by_severity": {
+        "high": 0,
+        "low": 0,
+        "medium": 0
+      },
+      "files_changed": 0,
+      "findings": 0,
+      "risk_level": "low",
+      "risk_score": 0,
+      "truncated": false
+    }
+  },
+  "arguments": {
+    "diff": "<contents of cases/case3_boundary.diff>",
+    "max_findings": 200
+  },
+  "case": "case3_boundary",
+  "description": "边界输入：只有删除行 + 二进制文件变更",
+  "input_file": "cases/case3_boundary.diff",
+  "tool": "change_risk_scan"
+}

@@ -1,0 +1,11 @@
+diff --git a/src/empty.py b/src/empty.py
+index 1234567..1234567 100644
+--- a/src/empty.py
++++ b/src/empty.py
+@@ -1,4 +1,2 @@
+-# 仅删除，无新增行
+-import os
+-print(os.name)
+diff --git a/assets/logo.png b/assets/logo.png
+index 9999999..8888888 100644
+Binary files a/assets/logo.png and b/assets/logo.png differ

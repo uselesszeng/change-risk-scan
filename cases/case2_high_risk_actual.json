@@ -1,0 +1,118 @@
+{
+  "actual_result": {
+    "findings": [
+      {
+        "file": "migrations/0007_drop_legacy.sql",
+        "line": 2,
+        "message": "新增行中出现破坏性 SQL",
+        "rule": "sql-destructive",
+        "severity": "high",
+        "snippet": "DROP TABLE legacy_orders;",
+        "title": "破坏性 SQL"
+      },
+      {
+        "file": "migrations/0007_drop_legacy.sql",
+        "line": 3,
+        "message": "新增行中出现破坏性 SQL",
+        "rule": "sql-destructive",
+        "severity": "high",
+        "snippet": "DELETE FROM users;",
+        "title": "破坏性 SQL"
+      },
+      {
+        "file": "migrations/0007_drop_legacy.sql",
+        "line": 4,
+        "message": "新增行中出现破坏性 SQL",
+        "rule": "sql-destructive",
+        "severity": "high",
+        "snippet": "ALTER TABLE accounts DROP COLUMN legacy_flag;",
+        "title": "破坏性 SQL"
+      },
+      {
+        "file": "src/auth/login.py",
+        "line": 11,
+        "message": "新增行中出现疑似硬编码凭据",
+        "rule": "secret",
+        "severity": "high",
+        "snippet": "API_KEY = \"sk-live-9f8a7b6c5d4e3f2a1b0c\"",
+        "title": "疑似凭据/密钥"
+      },
+      {
+        "file": "src/auth/login.py",
+        "line": 14,
+        "message": "新增行中出现危险调用或破坏性命令",
+        "rule": "dangerous-call",
+        "severity": "high",
+        "snippet": "return eval(user.get(\"profile_expr\", \"1\"))",
+        "title": "危险调用"
+      },
+      {
+        "file": "migrations/0007_drop_legacy.sql",
+        "line": 1,
+        "message": "改动涉及数据库迁移",
+        "rule": "db-migration",
+        "severity": "medium",
+        "snippet": "migrations/0007_drop_legacy.sql",
+        "title": "数据库迁移"
+      },
+      {
+        "file": "requirements.txt",
+        "line": 2,
+        "message": "改动涉及依赖声明",
+        "rule": "dependency",
+        "severity": "medium",
+        "snippet": "requirements.txt",
+        "title": "依赖变更"
+      },
+      {
+        "file": "src/auth/login.py",
+        "line": 11,
+        "message": "改动涉及认证或权限逻辑",
+        "rule": "auth-change",
+        "severity": "medium",
+        "snippet": "src/auth/login.py",
+        "title": "认证/权限相关改动"
+      },
+      {
+        "file": "tests/test_login.py",
+        "line": 1,
+        "message": "改动涉及认证或权限逻辑",
+        "rule": "auth-change",
+        "severity": "medium",
+        "snippet": "tests/test_login.py",
+        "title": "认证/权限相关改动"
+      },
+      {
+        "file": "tests/test_login.py",
+        "line": 1,
+        "message": "改动涉及测试文件，需确认覆盖未回退",
+        "rule": "test-touched",
+        "severity": "medium",
+        "snippet": "tests/test_login.py",
+        "title": "测试文件被改动"
+      }
+    ],
+    "schema": "change-risk-scan/1",
+    "summary": {
+      "added_lines": 10,
+      "by_severity": {
+        "high": 5,
+        "low": 0,
+        "medium": 5
+      },
+      "files_changed": 4,
+      "findings": 10,
+      "risk_level": "high",
+      "risk_score": 100,
+      "truncated": false
+    }
+  },
+  "arguments": {
+    "diff": "<contents of cases/case2_high_risk.diff>",
+    "max_findings": 200
+  },
+  "case": "case2_high_risk",
+  "description": "高风险变更：硬编码凭据 + eval + DROP TABLE + 认证/迁移/测试/依赖改动",
+  "input_file": "cases/case2_high_risk.diff",
+  "tool": "change_risk_scan"
+}

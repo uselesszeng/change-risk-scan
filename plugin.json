@@ -1,0 +1,34 @@
+{
+  "id": "change-risk-scan",
+  "name": {
+    "zh-CN": "变更风险扫描",
+    "en-US": "Change Risk Scan"
+  },
+  "version": "1.0.0",
+  "type": "tool",
+  "description": {
+    "zh-CN": "输入 unified diff，输出结构化变更风险清单与风险评分。纯确定性规则引擎，不调用模型、不联网。",
+    "en-US": "Scan a unified diff and return a structured risk list and score. Deterministic rules, no model calls, no network."
+  },
+  "author": "songge176",
+  "entry": {
+    "backend": "main.py"
+  },
+  "sdk": {
+    "version": "1.2.0",
+    "capabilities": [
+      "tools",
+      "logging"
+    ]
+  },
+  "qwenpaw_version": {
+    "min": "2.3.0",
+    "max": "2.4.0"
+  },
+  "dependencies": [],
+  "meta": {
+    "tools": [
+      "change_risk_scan"
+    ]
+  }
+}

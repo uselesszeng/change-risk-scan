@@ -1,0 +1,27 @@
+{
+  "actual_result": {
+    "findings": [],
+    "schema": "change-risk-scan/1",
+    "summary": {
+      "added_lines": 12,
+      "by_severity": {
+        "high": 0,
+        "low": 0,
+        "medium": 0
+      },
+      "files_changed": 2,
+      "findings": 0,
+      "risk_level": "low",
+      "risk_score": 0,
+      "truncated": false
+    }
+  },
+  "arguments": {
+    "diff": "<contents of cases/case1_low_risk.diff>",
+    "max_findings": 200
+  },
+  "case": "case1_low_risk",
+  "description": "常规低风险变更：文档新增一节 + 新增一个纯函数格式化模块",
+  "input_file": "cases/case1_low_risk.diff",
+  "tool": "change_risk_scan"
+}
