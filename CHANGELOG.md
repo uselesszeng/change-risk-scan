@@ -6,4 +6,8 @@
 
 ### Added
 
-- 初始发布 QwenPaw 插件 Change Risk Scan 1.0.0：unified diff 变更风险扫描（11 条规则 + 风险评分），附 3 个可复现案例与 5 项确定性测试
+- 初始发布 QwenPaw 插件 Change Risk Scan 1.0.0：unified diff 变更风险扫描（13 条规则 + 风险评分），附 3 个可复现案例与 5 项确定性测试
+
+### Changed
+
+- 修正规则数为 13 条并同步封面（CHANGELOG 规则数 11 → 13，封面图同步重渲染）
